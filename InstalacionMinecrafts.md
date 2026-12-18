@@ -34,6 +34,7 @@ Al abrir **Freesm Launcher** por primera vez, completa el asistente inicial (idi
 1. En la barra superior, haz clic en **Ajustes** (`Settings`) y entra a la pestaña **Cuentas** (`Accounts`) en el menú izquierdo.
 2. Haz clic en el botón **Añadir Offline** (`Add Offline`).
 3. Escribe el nombre de usuario que usarás en el servidor y haz clic en **OK**.
+   * *Importante:* Pasa tu nombre de usuario exacto al administrador para que te agregue a la **Whitelist** antes de entrar.
 
 ### Asignar la Memoria RAM recomendada
 1. En esa misma ventana de **Ajustes**, entra a la pestaña **Java**.
@@ -67,15 +68,15 @@ Para entrar al servidor sin errores de compatibilidad y tener buen rendimiento, 
 
 ### Mods obligatorios (Contenido del servidor)
 * **Fabric API** *(base necesaria para todos los mods)*
-* **Traveler's Backpack** *(mochilas equipables y campamento)*
+* **Traveler's Backpack** *(mochilas equipables, mejoras y saco de dormir)*
 * **Universal Graves** *(tumbas al morir para recuperar tus ítems)*
-* **Tree Harvester** *(tala árboles completos de un golpe agachándote y replanta el brote)*
+* **FallingTree** *(tala árboles completos rompiendo el tronco de abajo)*
 * **Spellbound Weapons** *(añade más de 20 armas épicas y especiales)*
 * **Dungeons and Taverns** *(añade mazmorras, estructuras y mini-jefes por el mundo)*
 * **Roughly Enough Items (REI)** *(buscador de recetas en el inventario)*
-* **Jade** *(muestra información del bloque o entidad que estás mirando)*
+* **Jade** *(muestra información del bloque, cofre o entidad que estás mirando)*
 
-> **Nota:** Al confirmar la descarga, Freesm Launcher añadirá automáticamente las librerías requeridas (`Collective`, `Architectury`, `Cardinal Components API`, `Cloth Config` y `Polymer`).
+> **Nota:** Al confirmar la descarga, Freesm Launcher añadirá automáticamente las librerías requeridas (`Architectury`, `Cardinal Components API`, `Cloth Config` y `Polymer`).
 
 ### Mods recomendados (Rendimiento, mapa y mejoras visuales en tu PC)
 * **Sodium** *(mejora drásticamente los FPS)*
@@ -84,6 +85,8 @@ Para entrar al servidor sin errores de compatibilidad y tener buen rendimiento, 
 * **Entity Culling** *(evita renderizar entidades ocultas detrás de paredes)*
 * **ImmediatelyFast** *(acelera el renderizado de menús, textos y entidades)*
 * **Xaero's Minimap** *(minimapa en pantalla y marcadores de ubicación)*
+* **Xaero's World Map** *(mapa gigante a pantalla completa presionando la tecla `M`)*
+* **Heart Indicator** *(muestra los corazones de vida encima de los compañeros)*
 * **Paper Doll** *(muestra tu personaje animado en la esquina al correr o nadar)*
 * **Mod Menu** *(permite configurar las opciones de cada mod dentro del juego)*
 * **AppleSkin** *(muestra la saturación de los alimentos)*
@@ -109,17 +112,6 @@ Si quieres el mismo aspecto visual mejorado sin perder FPS:
 1. En Freesm Launcher, haz doble clic sobre tu instancia **`1.21.4`** para iniciar el juego.
 2. En el menú principal de Minecraft, entra a **Multijugador** (`Multiplayer`).
 3. Haz clic en **Añadir servidor** (`Add Server`) o **Conexión directa** (`Direct Connection`).
-4. En **Dirección del servidor**, pega exactamente el dominio público:
+4. En **Dirección del servidor**, pega exactamente:
    ```text
-   cheerleader-polymerase.tun.ply.gg
-   ```
-5. Haz clic en **Entrar al servidor**.
-
----
-
-## Solución rápida a problemas comunes
-
-* **El juego no abre o da error de Java:** Verifica en **Ajustes > Java > Detección automática** que esté seleccionada la ruta de **Java 21**.
-* **Error al entrar al servidor (`Incompatible mod set`):** Revisa que tu instancia sea exactamente **Minecraft 1.21.4 con Fabric** y que tengas instalados todos los mods de la lista **Mods obligatorios** en su versión de `1.21.4`.
-* **El muñequito de Paper Doll tapa el minimapa:** Entra a **Esc > Mods > Paper Doll** (ícono de configuración) y baja su escala (`Scale`) o aumenta su posición vertical (`Y`) para ubicarlo debajo del mapa.
-* **Bajos FPS:** Entra en **Opciones > Gráficos**, ajusta la **Distancia de renderizado** entre `8` y `12 chunks` y activa **VSync**.
+   la-onda.play.hosting
